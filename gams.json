@@ -1,10 +1,10 @@
 {
   "plugins": [
     {
-      "$file": "https://github.com/kkgams/plugin.fs/releases/download/v0.2.3/plugin.fs.wasm"
+      "$file": "https://github.com/kkgams/plugin.fs/releases/download/v0.2.4/plugin.fs.wasm"
     },
     {
-      "$file": "https://github.com/kkgams/plugin.layout/releases/download/v0.2.3/plugin.layout.wasm"
+      "$file": "https://github.com/kkgams/plugin.layout/releases/download/v0.2.4/plugin.layout.wasm"
     },
     "build.nosync/plugin.respack.wasm"
   ],
@@ -13,7 +13,7 @@
     "theme": {
       "url": {
         "$file": {
-          "url": "https://github.com/kkgams/theme.gams/releases/download/v1.0.2/theme.gams.zip",
+          "url": "https://github.com/kkgams/theme.gams/releases/download/v1.1.0/theme.gams.zip",
           "entry": "themes/the98.css"
         }
       }
@@ -22,7 +22,7 @@
       "ui-context": {
         "url": {
           "$file": {
-            "url": "https://github.com/kkgams/ui-service.context/releases/download/v0.2.3/ui-service.context.zip",
+            "url": "https://github.com/kkgams/ui-service.context/releases/download/v0.2.4/ui-service.context.zip",
             "entry": "ui-plugins/context.js"
           }
         }
@@ -30,7 +30,7 @@
       "ui-keys": {
         "url": {
           "$file": {
-            "url": "https://github.com/kkgams/ui-service.keys/releases/download/v0.2.2/ui-service.keys.zip",
+            "url": "https://github.com/kkgams/ui-service.keys/releases/download/v0.2.3/ui-service.keys.zip",
             "entry": "ui-plugins/keys.js"
           }
         }
@@ -38,7 +38,7 @@
       "ui-toast": {
         "url": {
           "$file": {
-            "url": "https://github.com/kkgams/ui-service.toast/releases/download/v0.2.2/ui-service.toast.zip",
+            "url": "https://github.com/kkgams/ui-service.toast/releases/download/v0.2.3/ui-service.toast.zip",
             "entry": "ui-plugins/toast.js"
           }
         }
@@ -46,7 +46,7 @@
       "ui-popup": {
         "url": {
           "$file": {
-            "url": "https://github.com/kkgams/ui-service.popup/releases/download/v0.2.2/ui-service.popup.zip",
+            "url": "https://github.com/kkgams/ui-service.popup/releases/download/v0.2.3/ui-service.popup.zip",
             "entry": "ui-plugins/popup.js"
           }
         }
@@ -54,7 +54,7 @@
       "ui-tooltip": {
         "url": {
           "$file": {
-            "url": "https://github.com/kkgams/ui-service.tooltip/releases/download/v0.2.2/ui-service.tooltip.zip",
+            "url": "https://github.com/kkgams/ui-service.tooltip/releases/download/v0.2.3/ui-service.tooltip.zip",
             "entry": "ui-plugins/tooltip.js"
           }
         }
@@ -62,7 +62,7 @@
       "ui-layout": {
         "url": {
           "$file": {
-            "url": "https://github.com/kkgams/ui-service.layout/releases/download/v0.2.2/ui-service.layout.zip",
+            "url": "https://github.com/kkgams/ui-service.layout/releases/download/v0.2.3/ui-service.layout.zip",
             "entry": "ui-plugins/layout.js"
           }
         },
@@ -75,7 +75,7 @@
       "view-files": {
         "url": {
           "$file": {
-            "url": "https://github.com/kkgams/view.files/releases/download/v1.0.1/view.files.zip",
+            "url": "https://github.com/kkgams/view.files/releases/download/v1.0.2/view.files.zip",
             "entry": "views/view-files.js"
           }
         },
@@ -91,7 +91,7 @@
       "files-rename": {
         "url": {
           "$file": {
-            "url": "https://github.com/kkgams/view.files/releases/download/v1.0.1/view.files.zip",
+            "url": "https://github.com/kkgams/view.files/releases/download/v1.0.2/view.files.zip",
             "entry": "views/files-rename.js"
           }
         },
@@ -101,7 +101,7 @@
       "files-default": {
         "url": {
           "$file": {
-            "url": "https://github.com/kkgams/view.files/releases/download/v1.0.1/view.files.zip",
+            "url": "https://github.com/kkgams/view.files/releases/download/v1.0.2/view.files.zip",
             "entry": "views/files-default.js"
           }
         },
